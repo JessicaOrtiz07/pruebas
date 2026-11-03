@@ -106,7 +106,7 @@ background:#15171A url('../images/backgrounds/hero-camara.png') center/cover no-
 .qs-intro h2 em,.qs-mv h2 em,.qs-areas h2 em{color:var(--orange);font-style:normal}
 .qs-intro p{color:var(--gray);font-size:16px;line-height:1.7;margin:0 0 14px}
 .qs-intro-media{position:relative;margin:0}
-.qs-photo{aspect-ratio:4/5;max-height:560px;width:100%;background:linear-gradient(135deg,#292929,#555) center/cover no-repeat}
+.qs-photo{aspect-ratio:4/5;max-height:500px;width:100%;background:linear-gradient(135deg,#292929,#555) center/cover no-repeat}
 .qs-intro-media:before{content:"";position:absolute;right:-18px;top:-18px;width:55%;height:55%;border:2px solid var(--orange);z-index:-1}
 .qs-badge{position:absolute;left:-28px;bottom:36px;background:var(--orange);color:var(--dark);padding:22px 26px;display:flex;align-items:center;gap:14px;box-shadow:0 18px 38px rgba(0,0,0,.18)}
 .qs-badge strong{font-size:54px;font-weight:900;line-height:.9}
@@ -128,7 +128,8 @@ background:#15171A url('../images/backgrounds/hero-camara.png') center/cover no-
 .qs-mv-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .qs-mv-card{position:relative;padding:44px 40px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);overflow:hidden;transition:border-color .3s,transform .3s}
 .qs-mv-card:hover{border-color:var(--orange);transform:translateY(-5px)}
-.qs-mv-n{position:absolute;right:24px;top:6px;font-size:110px;font-weight:900;line-height:1;color:rgba(245,130,32,.14)}
+.qs-mv-n{position:absolute;right:24px;bottom:6px;font-size:100px;font-weight:900;line-height:1;color:rgba(245,130,32,.14)}
+.qs-mv-n img{object-fit:contain;display:block;margin-top:6px;right: 400px;}
 .qs-mv-card h3{font-size:28px;margin:0 0 14px;font-weight:900;position:relative}
 .qs-mv-card h3:after{content:"";display:block;width:40px;height:3px;background:var(--orange);margin-top:12px}
 .qs-mv-card p{font-size:17px;line-height:1.65;color:#d4d6d9;margin:0;position:relative;max-width:480px}
