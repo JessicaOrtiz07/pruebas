@@ -10,6 +10,14 @@
 /* --- Encabezado --------------------------------------------------------- */
 .header{height:82px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;border-bottom:1px solid #eee;position:sticky;top:0;z-index:50}
 .logo{display:flex;align-items:center}.logo img{display:block;height:48px;width:auto}
+/* Separador (h5) y texto (h4) junto al logo */
+.logo h4,.logo h5{margin:0;line-height:1;white-space:nowrap}
+.logo h5{font-size:40px;font-weight:300;color:var(--orange);margin:0 14px;transform:translateY(-3px)}
+.logo h4{font-size:16px;font-weight:700}
+@media(max-width:600px){
+  .logo h5{font-size:30px;margin:0 8px;transform:translateY(-2px)}
+  .logo h4{font-size:13px}
+}
 .nav{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:700}.nav a:hover,.nav a.active{color:var(--orange)}.nav-cta{background:var(--orange);color:#fff!important;padding:12px 19px}.menu{display:none;border:0;background:none;font-size:28px;cursor:pointer}
 
 /* --- Elementos comunes -------------------------------------------------- */
@@ -18,8 +26,7 @@
 
 /* --- Banner principal (diseño de index 1) ------------------------------- */
 .banner{position:relative;overflow:hidden;color:#fff;padding:110px 6vw 180px;
-background:#15171A url('../images/backgrounds/hero-camara.png') center/cover no-repeat}
-.banner:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,11,13,.7),rgba(10,11,13,.15) 60%,transparent)}
+background:#15171A url('../images/backgrounds/banner.jpeg') center/cover no-repeat}
 .banner-content{position:relative;z-index:2;max-width:760px}
 .banner h1{font-size:clamp(42px,6vw,76px);line-height:.97;font-weight:900;margin:0;max-width:14ch}
 .banner p{max-width:52ch;color:#c9ccd1;font-size:18px;margin:24px 0 32px}
@@ -95,7 +102,7 @@ background:#15171A url('../images/backgrounds/hero-camara.png') center/cover no-
 
 /* --- Subpágina: Quiénes somos ------------------------------------------ */
 .qs-banner{padding:90px 6vw 160px;background-image:url('https://inelecsoluciones.com.mx/wp-content/uploads/2019/01/HEADER_3.jpg'),url('../images/backgrounds/hero-camara.png');background-position:center}
-.qs-banner:before{background:linear-gradient(90deg,rgba(10,11,13,.92),rgba(10,11,13,.6) 60%,rgba(10,11,13,.35))}
+.qs-banner:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,11,13,.92),rgba(10,11,13,.6) 60%,rgba(10,11,13,.35))}
 .qs-banner h1 em{color:var(--orange);font-style:normal}
 .qs-banner p{color:#c9ccd1}
 .qs-crumbs{font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#a9adb3;margin-bottom:20px;display:flex;gap:10px}
@@ -244,10 +251,9 @@ background:#15171A url('../images/backgrounds/hero-camara.png') center/cover no-
 /* ==========================================================================
    Diseño 2026-12: inicio (banner, tarjetas, quiénes somos, contacto, redes, pie)
    ========================================================================== */
-.hb{margin:18px 2.6vw 0;height:560px;border:1px solid #e3e3df;background:url('../images/backgrounds/equipo-inelec.jpg') 60% 28%/cover no-repeat;position:relative;display:flex;align-items:center;overflow:hidden}
-.hb:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,11,13,.82),rgba(10,11,13,.5) 30%,rgba(10,11,13,0) 55%)}
+.hb{margin:18px 2.6vw 0;height:560px;border:1px solid #e3e3df;background:url('../images/backgrounds/banner.jpeg') 60% 28%/cover no-repeat;position:relative;display:flex;align-items:center;overflow:hidden}
 .hb-in{position:relative;padding:0 3.5vw}
-.hb h1{color:#fff;font-size:60px;line-height:1.05;font-weight:900;margin:0;max-width:11.5ch}
+.hb h1{color:#fff;font-size:60px;line-height:1.05;font-weight:900;margin:0;max-width:11.5ch;text-shadow:0 2px 14px rgba(0,0,0,.65)}
 .hb-cta{display:flex;gap:14px;margin-top:34px}
 .sol{padding:56px 2.6vw 30px;text-align:center}
 .sol .heading{margin-bottom:34px}.sol .heading h2{font-size:44px}.sol .heading p{font-size:16px}
@@ -343,4 +349,69 @@ background:#15171A url('../images/backgrounds/hero-camara.png') center/cover no-
 
 /* --- Responsive de la página de inicio -------------------------------- */
 @media(max-width:1000px){.sc-grid{grid-template-columns:repeat(2,1fr)}.ct{grid-template-columns:1fr;gap:44px}.mv3{grid-template-columns:1fr;padding:40px 6vw}.mv3>div+div{border-left:0;border-top:1px solid #ddd;padding-top:26px}.so{grid-template-columns:1fr 1fr}.so h2{border-right:0;grid-column:1/-1}.ab h2{font-size:42px}.ab-lines{width:90%;opacity:.6}.ab-wm{font-size:110px}}
-@media(max-width:640px){.hb{height:460px;margin:12px 12px 0;background-position:68% 28%}.hb:before{background:linear-gradient(90deg,rgba(10,11,13,.85),rgba(10,11,13,.55) 70%,rgba(10,11,13,.25))}.hb h1{font-size:40px}.hb-cta{flex-direction:column;align-items:flex-start}.sol{padding:48px 16px 20px}.sol .heading h2{font-size:32px}.sc-grid{grid-template-columns:1fr}.ab{padding:50px 22px 90px}.ab h2{font-size:34px}.ab-wm{font-size:72px}.ct{padding:60px 20px 40px}.ct h2{font-size:34px}.ct-data div{grid-template-columns:24px 1fr}.ct-data dt{border:0}.ct-data dd{grid-column:2}.ct-form{padding:26px 20px}.ct-sales .ct-n{font-size:18px;flex-wrap:wrap}.so{grid-template-columns:1fr;padding:28px 20px}.ft{flex-direction:column-reverse;gap:16px;align-items:flex-start;padding:24px 20px 34px}}
+@media(max-width:640px){.hb{height:460px;margin:12px 12px 0;background-position:68% 28%}.hb h1{font-size:40px}.hb-cta{flex-direction:column;align-items:flex-start}.sol{padding:48px 16px 20px}.sol .heading h2{font-size:32px}.sc-grid{grid-template-columns:1fr}.ab{padding:50px 22px 90px}.ab h2{font-size:34px}.ab-wm{font-size:72px}.ct{padding:60px 20px 40px}.ct h2{font-size:34px}.ct-data div{grid-template-columns:24px 1fr}.ct-data dt{border:0}.ct-data dd{grid-column:2}.ct-form{padding:26px 20px}.ct-sales .ct-n{font-size:18px;flex-wrap:wrap}.so{grid-template-columns:1fr;padding:28px 20px}.ft{flex-direction:column-reverse;gap:16px;align-items:flex-start;padding:24px 20px 34px}}
+/* --- Animaciones de la página de inicio -------------------------------
+   Solo CSS. Para quitarlas, borra este bloque completo. */
+.hb-in{position:static}.hb h1,.hb-cta{position:relative;z-index:2}
+/* Circuito sobre la foto */
+.hb:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1600' height='560' viewBox='0 0 1600 560'%3E%3Cstyle%3E.b{fill:none;stroke:%23F58220;stroke-width:1.6;opacity:.6}.n{fill:%2315171A;stroke:%23F58220;stroke-width:2}%3C/style%3E%3Cpath class='b' d='M-10 520H210L250 480H520L556 516H840L880 476H1130L1166 512H1610'/%3E%3Cpath class='b' d='M-10 546H330L358 518H470L498 546H930L962 514H1060L1092 546H1610'/%3E%3Cpath class='b' d='M1610 452H1440L1404 488H1290'/%3E%3Ccircle class='n' cx='250' cy='480' r='4.5'/%3E%3Ccircle class='n' cx='556' cy='516' r='4.5'/%3E%3Ccircle class='n' cx='880' cy='476' r='4.5'/%3E%3Ccircle class='n' cx='1166' cy='512' r='4.5'/%3E%3Ccircle class='n' cx='498' cy='546' r='4.5'/%3E%3Ccircle class='n' cx='962' cy='514' r='4.5'/%3E%3Ccircle class='n' cx='1290' cy='488' r='4.5'/%3E%3Ccircle class='n' cx='70' cy='520' r='4.5'/%3E%3Ccircle class='n' cx='700' cy='516' r='4.5'/%3E%3Ccircle class='n' cx='1400' cy='512' r='4.5'/%3E%3C/svg%3E") right bottom/cover no-repeat}
+@media(prefers-reduced-motion:no-preference){
+  .hb:after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1600' height='560' viewBox='0 0 1600 560'%3E%3Cstyle%3E.b{fill:none;stroke:%23F58220;stroke-width:1.6;opacity:.6}.n{fill:%2315171A;stroke:%23F58220;stroke-width:2}.g,.p{fill:none;stroke-linecap:round;stroke-dasharray:60 540;animation:f 4s linear infinite}.g{stroke:%23F58220;stroke-width:7;opacity:.45}.p{stroke:%23FFE3C7;stroke-width:2.6}.h{fill:%23F58220;animation:o 2.4s ease-out infinite}@keyframes f{from{stroke-dashoffset:600}to{stroke-dashoffset:0}}@keyframes o{0%25{opacity:.7;r:4px}70%25,100%25{opacity:0;r:17px}}%3C/style%3E%3Cpath class='b' d='M-10 520H210L250 480H520L556 516H840L880 476H1130L1166 512H1610'/%3E%3Cpath class='b' d='M-10 546H330L358 518H470L498 546H930L962 514H1060L1092 546H1610'/%3E%3Cpath class='b' d='M1610 452H1440L1404 488H1290'/%3E%3Cpath class='g' style='animation-duration:3.6s' d='M-10 520H210L250 480H520L556 516H840L880 476H1130L1166 512H1610'/%3E%3Cpath class='p' style='animation-duration:3.6s' d='M-10 520H210L250 480H520L556 516H840L880 476H1130L1166 512H1610'/%3E%3Cpath class='g' style='animation-duration:5s' d='M-10 546H330L358 518H470L498 546H930L962 514H1060L1092 546H1610'/%3E%3Cpath class='p' style='animation-duration:5s' d='M-10 546H330L358 518H470L498 546H930L962 514H1060L1092 546H1610'/%3E%3Cpath class='g' style='animation-duration:4.2s' d='M1610 452H1440L1404 488H1290'/%3E%3Cpath class='p' style='animation-duration:4.2s' d='M1610 452H1440L1404 488H1290'/%3E%3Ccircle class='h' cx='250' cy='480' r='4' style='animation-delay:-0.0s'/%3E%3Ccircle class='h' cx='556' cy='516' r='4' style='animation-delay:-0.7s'/%3E%3Ccircle class='h' cx='880' cy='476' r='4' style='animation-delay:-1.4s'/%3E%3Ccircle class='h' cx='1166' cy='512' r='4' style='animation-delay:-2.1s'/%3E%3Ccircle class='h' cx='498' cy='546' r='4' style='animation-delay:-0.4s'/%3E%3Ccircle class='h' cx='962' cy='514' r='4' style='animation-delay:-1.1s'/%3E%3Ccircle class='h' cx='1290' cy='488' r='4' style='animation-delay:-1.8s'/%3E%3Ccircle class='h' cx='70' cy='520' r='4' style='animation-delay:-0.1s'/%3E%3Ccircle class='h' cx='700' cy='516' r='4' style='animation-delay:-0.8s'/%3E%3Ccircle class='h' cx='1400' cy='512' r='4' style='animation-delay:-1.5s'/%3E%3Ccircle class='n' cx='250' cy='480' r='4.5'/%3E%3Ccircle class='n' cx='556' cy='516' r='4.5'/%3E%3Ccircle class='n' cx='880' cy='476' r='4.5'/%3E%3Ccircle class='n' cx='1166' cy='512' r='4.5'/%3E%3Ccircle class='n' cx='498' cy='546' r='4.5'/%3E%3Ccircle class='n' cx='962' cy='514' r='4.5'/%3E%3Ccircle class='n' cx='1290' cy='488' r='4.5'/%3E%3Ccircle class='n' cx='70' cy='520' r='4.5'/%3E%3Ccircle class='n' cx='700' cy='516' r='4.5'/%3E%3Ccircle class='n' cx='1400' cy='512' r='4.5'/%3E%3C/svg%3E")}
+  .hb:before{content:"";position:absolute;inset:0;background:inherit;animation:hb-zoom 7s cubic-bezier(.2,.7,.2,1) backwards}
+  /* Luz de escáner que cruza el banner */
+  .hb-in:before{content:"";position:absolute;left:0;top:0;width:18%;height:100%;z-index:1;pointer-events:none;opacity:0;background:linear-gradient(90deg,transparent,rgba(245,130,32,.12) 55%,rgba(245,130,32,.55) 97%,#FFE3C7 99%,transparent);animation:hb-escaner 9s linear infinite}
+  .hb h1{animation:hb-escribe 1.1s cubic-bezier(.6,0,.2,1) .3s backwards}
+  .hb-cta .btn{animation:hb-sube .7s cubic-bezier(.2,.7,.2,1) 1s backwards}
+  .hb-cta .btn+.btn{animation-delay:1.15s}
+  /* Al bajar: cada sección aparece al entrar en pantalla */
+  @supports(animation-timeline:view()){
+    .sol .heading,.sc,.ab-in,.mv3>div,.ct>*,.so>*{animation:in-sube linear backwards;animation-timeline:view();animation-range:entry 0% entry 60%}
+  }
+}
+@keyframes in-sube{from{opacity:0;translate:0 36px}}
+@keyframes hb-zoom{from{transform:scale(1.14)}}
+@keyframes hb-sube{from{opacity:0;transform:translateY(28px)}}
+@keyframes hb-escribe{from{clip-path:inset(-20px 100% -20px -20px)}to{clip-path:inset(-20px -20px -20px -20px)}}
+@keyframes hb-escaner{0%{transform:translateX(-100%);opacity:1}22%{transform:translateX(560%);opacity:1}23%,100%{transform:translateX(560%);opacity:0}}
+
+/* --- Animaciones del cuerpo de la página ------------------------------
+   Para quitar una, borra solo su parte. */
+/* Corriente en las líneas de "Más de 20 años" */
+.ab-lines .pulso{display:none}
+.stats strong[data-contador]{font-variant-numeric:tabular-nums}
+@media(prefers-reduced-motion:no-preference){
+  .ab-lines .pulso{display:block;stroke:#FFE3C7;stroke-width:2.6;stroke-linecap:round;stroke-dasharray:46 954;filter:drop-shadow(0 0 4px #F58220);animation:ab-corre 4.5s linear infinite}
+  @supports(animation-timeline:view()){
+    /* Las curvas se dibujan al llegar a la sección */
+    .ab{view-timeline:--ab block}
+    .ab-lines path:not(.pulso){stroke-dasharray:700;animation:ab-dibuja linear both;animation-timeline:--ab;animation-range:entry 20% cover 48%}
+    /* Línea de avance arriba de la página de inicio */
+    body:has(.inelec-hb):before{content:"";position:fixed;left:0;top:0;width:100%;height:4px;z-index:60;background:linear-gradient(90deg,#F58220,#FFB36B);box-shadow:0 0 8px rgba(245,130,32,.7);transform-origin:left;pointer-events:none;animation:avance linear both;animation-timeline:scroll(root)}
+  }
+}
+@keyframes ab-corre{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+@keyframes ab-dibuja{from{stroke-dashoffset:700}to{stroke-dashoffset:0}}
+@keyframes avance{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* --- Páginas de servicios: franja con número de área e ícono ---------- */
+.sv-intro{position:relative;padding-top:140px;align-items:start}
+.sv-intro .qs-badge{display:none}
+.sv-intro .qs-intro-media{margin-left:0}
+.sv-intro .qs-crumbs{position:absolute;top:10px;left:5vw;right:calc(5vw - 18px);height:75px;margin:0;padding:0 110px 0 24px;display:flex;align-items:center;gap:0;background:#000;border-left:12px solid var(--orange);color:#fff;font-size:0;letter-spacing:0}
+.sv-intro .qs-crumbs a{display:none}
+.sv-intro .qs-crumbs:before{content:"00";font-family:"Segoe UI","Open Sans",Arial,sans-serif;font-size:54px;font-weight:800;line-height:1}
+.sv-intro .qs-crumbs:after{content:"ÁREA DE SERVICIO";font-family:"Segoe UI","Open Sans",Arial,sans-serif;font-size:25px;font-weight:400;line-height:60px;letter-spacing:.5px;white-space:nowrap;margin-left:24px;padding-left:28px;border-left:5px solid #fff}
+.sv-intro .sv-icon{position:absolute;top:14px;right:calc(5vw + 18px);width:67px;height:67px;margin:0;filter:brightness(0) invert(1)}
+.sv-intro:has([src*="iconos/calidad-energia"]) .qs-crumbs:before{content:"01"}
+.sv-intro:has([src*="iconos/climatizacion"]) .qs-crumbs:before{content:"02"}
+.sv-intro:has([src*="iconos/seguridad"]) .qs-crumbs:before{content:"03"}
+.sv-intro:has([src*="iconos/telecomunicaciones"]) .qs-crumbs:before{content:"04"}
+.sv-intro:has([src*="iconos/servicios"]) .qs-crumbs:before{content:"05"}
+.sv-intro:has([src*="iconos/descontaminacion"]) .qs-crumbs:before{content:"06"}
+@media(max-width:600px){
+  .sv-intro{padding-top:115px}
+  .sv-intro .qs-crumbs{left:20px;right:20px;height:62px;padding:0 64px 0 14px;border-left-width:8px}
+  .sv-intro .qs-crumbs:before{font-size:38px}
+  .sv-intro .qs-crumbs:after{font-size:15px;line-height:44px;margin-left:13px;padding-left:14px;border-left-width:3px}
+  .sv-intro .sv-icon{top:18px;right:32px;width:46px;height:46px}
+}
