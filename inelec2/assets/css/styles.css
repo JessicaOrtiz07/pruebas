@@ -101,7 +101,7 @@ background:#15171A url('../images/backgrounds/banner.jpeg') center/cover no-repe
 .footer{display:grid;grid-template-columns:1fr 2fr 1.2fr;gap:40px;padding:48px 6vw;background:#fff;border-top:1px solid #eee}.footer-brand strong{font-size:30px;display:block}.footer-brand small{font-size:9px;letter-spacing:5px;color:var(--orange)}.footer-links{display:flex;gap:20px;flex-wrap:wrap;align-content:flex-start}.footer-links a:hover{color:var(--orange)}.footer-contact{display:flex;flex-direction:column;gap:5px;color:#666;font-size:13px}.footer-contact strong{color:#111;font-size:16px}.copyright{padding:15px 6vw;font-size:11px;color:#777;border-top:1px solid #eee}
 
 /* --- Subpágina: Quiénes somos ------------------------------------------ */
-.qs-banner{padding:90px 6vw 160px;background-image:url('https://inelecsoluciones.com.mx/wp-content/uploads/2019/01/HEADER_3.jpg'),url('../images/backgrounds/hero-camara.png');background-position:center}
+.qs-banner{padding:90px 6vw 160px;background-image:url('../images/backgrounds/banner.jpeg'),url('../images/backgrounds/equipo-inelec.jpg');background-position:center}
 .qs-banner:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,11,13,.92),rgba(10,11,13,.6) 60%,rgba(10,11,13,.35))}
 .qs-banner h1 em{color:var(--orange);font-style:normal}
 .qs-banner p{color:#c9ccd1}
