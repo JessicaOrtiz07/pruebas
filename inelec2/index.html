@@ -12,7 +12,7 @@
 </head>
 <body>
 <header class="header">
-  <a class="logo" href="index.html"><img src="assets/images/logo/logo-inelec.png" alt="INELEC Soluciones" width="150" height="50"></a>
+  <a class="logo" href="index.html"><img src="assets/images/logo/logo-inelec.png" alt="INELEC Soluciones" width="150" height="50"><h5>|</h5><h4> 20 años de experiencia</h4></a>
   <button class="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
   <nav class="nav">
     <a href="index.html" class="active" aria-current="page">Inicio</a><a href="quienes.html">Quiénes somos</a><a href="index.html#soluciones">Soluciones Integrales</a><a href="index.html#proyectos">Proyectos</a><a href="index.html#contacto">Bolsa de trabajo</a><a class="nav-cta" href="index.html#contacto">Contacto →</a>
@@ -20,8 +20,102 @@
 </header>
 
 <main>
-<section class="hb" aria-label="Banner principal"><div class="hb-in"><h1>Calidad y continuidad de la energía</h1>
-<div class="hb-cta"><a class="btn" href="#contacto">SOLICITAR COTIZACIÓN <b>→</b></a><a class="btn btn-o" href="#soluciones">VER SOLUCIONES</a></div></div></section>
+<!-- ===== INELEC · Banner con 3 fotos automáticas y aleatorias =====
+     Sirve en index.html y en WordPress (HTML personalizado / widget HTML de Elementor).
+     Las fotos se cambian en la lista FOTOS, más abajo. -->
+<style>
+.inelec-hb{position:relative;margin:18px 2.6vw 0;display:flex;align-items:center;height:560px;overflow:hidden;background:#15171A;font-family:Arial,Helvetica,sans-serif;box-sizing:border-box}
+.inelec-hb *{box-sizing:border-box}
+.inelec-hb .inelec-fotos{position:absolute;inset:0}
+.inelec-hb .inelec-foto{position:absolute;inset:0;width:100%;height:100%;max-width:none;margin:0;object-fit:cover;object-position:60% 28%;border-radius:0}
+.inelec-hb .inelec-circuito{position:absolute;inset:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1600' height='560' viewBox='0 0 1600 560'%3E%3Cstyle%3E.b{fill:none;stroke:%23F58220;stroke-width:1.6;opacity:.6}.n{fill:%2315171A;stroke:%23F58220;stroke-width:2}%3C/style%3E%3Cpath class='b' d='M-10 520H210L250 480H520L556 516H840L880 476H1130L1166 512H1610'/%3E%3Cpath class='b' d='M-10 546H330L358 518H470L498 546H930L962 514H1060L1092 546H1610'/%3E%3Cpath class='b' d='M1610 452H1440L1404 488H1290'/%3E%3Ccircle class='n' cx='250' cy='480' r='4.5'/%3E%3Ccircle class='n' cx='556' cy='516' r='4.5'/%3E%3Ccircle class='n' cx='880' cy='476' r='4.5'/%3E%3Ccircle class='n' cx='1166' cy='512' r='4.5'/%3E%3Ccircle class='n' cx='498' cy='546' r='4.5'/%3E%3Ccircle class='n' cx='962' cy='514' r='4.5'/%3E%3Ccircle class='n' cx='1290' cy='488' r='4.5'/%3E%3Ccircle class='n' cx='70' cy='520' r='4.5'/%3E%3Ccircle class='n' cx='700' cy='516' r='4.5'/%3E%3Ccircle class='n' cx='1400' cy='512' r='4.5'/%3E%3C/svg%3E") right bottom/cover no-repeat}
+.inelec-hb .inelec-escaner{position:absolute;left:0;top:0;width:18%;height:100%;pointer-events:none;opacity:0;z-index:1;background:linear-gradient(90deg,transparent,rgba(245,130,32,.12) 55%,rgba(245,130,32,.55) 97%,#FFE3C7 99%,transparent)}
+.inelec-hb .inelec-in{position:relative;z-index:2;padding:0 5vw}
+.inelec-hb .inelec-titulo{color:#fff;font-family:inherit;font-size:60px;line-height:1.05;font-weight:900;letter-spacing:normal;text-transform:none;margin:0;padding:0;max-width:11.5ch;text-shadow:0 1px 3px rgba(0,0,0,.55),0 2px 18px rgba(0,0,0,.7)}
+.inelec-hb .inelec-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.inelec-hb a.inelec-btn{display:inline-flex;align-items:center;gap:18px;background:#F58220;color:#fff;border:1.5px solid #F58220;padding:13px 21px;font-size:12px;font-weight:800;line-height:1.4;text-decoration:none;transition:.25s}
+.inelec-hb a.inelec-btn:hover{background:#111;border-color:#111;color:#fff}
+.inelec-hb a.inelec-btn-o{background:rgba(21,23,26,.55);border-color:rgba(255,255,255,.75)}
+.inelec-hb a.inelec-btn-o:hover{background:rgba(21,23,26,.75);border-color:#F58220;color:#F58220}
+.inelec-hb .inelec-pausa{position:absolute;right:16px;top:16px;z-index:3;width:36px;height:36px;min-width:0;padding:0;margin:0;border:1px solid rgba(255,255,255,.6);border-radius:50%;background:rgba(21,23,26,.55);color:#fff;font:700 12px/1 Arial,sans-serif;cursor:pointer}
+.inelec-hb .inelec-pausa:hover,.inelec-hb .inelec-pausa:focus-visible{background:#F58220;border-color:#F58220}
+@media(max-width:640px){.inelec-hb{height:460px;margin:12px 12px 0}.inelec-hb .inelec-foto{object-position:68% 28%}.inelec-hb .inelec-titulo{font-size:40px}.inelec-hb .inelec-cta{flex-direction:column;align-items:flex-start}}
+@media(prefers-reduced-motion:no-preference){
+.inelec-hb .inelec-circuito{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1600' height='560' viewBox='0 0 1600 560'%3E%3Cstyle%3E.b{fill:none;stroke:%23F58220;stroke-width:1.6;opacity:.6}.n{fill:%2315171A;stroke:%23F58220;stroke-width:2}.g,.p{fill:none;stroke-linecap:round;stroke-dasharray:60 540;animation:f 4s linear infinite}.g{stroke:%23F58220;stroke-width:7;opacity:.45}.p{stroke:%23FFE3C7;stroke-width:2.6}.h{fill:%23F58220;animation:o 2.4s ease-out infinite}@keyframes f{from{stroke-dashoffset:600}to{stroke-dashoffset:0}}@keyframes o{0%25{opacity:.7;r:4px}70%25,100%25{opacity:0;r:17px}}%3C/style%3E%3Cpath class='b' d='M-10 520H210L250 480H520L556 516H840L880 476H1130L1166 512H1610'/%3E%3Cpath class='b' d='M-10 546H330L358 518H470L498 546H930L962 514H1060L1092 546H1610'/%3E%3Cpath class='b' d='M1610 452H1440L1404 488H1290'/%3E%3Cpath class='g' style='animation-duration:3.6s' d='M-10 520H210L250 480H520L556 516H840L880 476H1130L1166 512H1610'/%3E%3Cpath class='p' style='animation-duration:3.6s' d='M-10 520H210L250 480H520L556 516H840L880 476H1130L1166 512H1610'/%3E%3Cpath class='g' style='animation-duration:5s' d='M-10 546H330L358 518H470L498 546H930L962 514H1060L1092 546H1610'/%3E%3Cpath class='p' style='animation-duration:5s' d='M-10 546H330L358 518H470L498 546H930L962 514H1060L1092 546H1610'/%3E%3Cpath class='g' style='animation-duration:4.2s' d='M1610 452H1440L1404 488H1290'/%3E%3Cpath class='p' style='animation-duration:4.2s' d='M1610 452H1440L1404 488H1290'/%3E%3Ccircle class='h' cx='250' cy='480' r='4' style='animation-delay:-0.0s'/%3E%3Ccircle class='h' cx='556' cy='516' r='4' style='animation-delay:-0.7s'/%3E%3Ccircle class='h' cx='880' cy='476' r='4' style='animation-delay:-1.4s'/%3E%3Ccircle class='h' cx='1166' cy='512' r='4' style='animation-delay:-2.1s'/%3E%3Ccircle class='h' cx='498' cy='546' r='4' style='animation-delay:-0.4s'/%3E%3Ccircle class='h' cx='962' cy='514' r='4' style='animation-delay:-1.1s'/%3E%3Ccircle class='h' cx='1290' cy='488' r='4' style='animation-delay:-1.8s'/%3E%3Ccircle class='h' cx='70' cy='520' r='4' style='animation-delay:-0.1s'/%3E%3Ccircle class='h' cx='700' cy='516' r='4' style='animation-delay:-0.8s'/%3E%3Ccircle class='h' cx='1400' cy='512' r='4' style='animation-delay:-1.5s'/%3E%3Ccircle class='n' cx='250' cy='480' r='4.5'/%3E%3Ccircle class='n' cx='556' cy='516' r='4.5'/%3E%3Ccircle class='n' cx='880' cy='476' r='4.5'/%3E%3Ccircle class='n' cx='1166' cy='512' r='4.5'/%3E%3Ccircle class='n' cx='498' cy='546' r='4.5'/%3E%3Ccircle class='n' cx='962' cy='514' r='4.5'/%3E%3Ccircle class='n' cx='1290' cy='488' r='4.5'/%3E%3Ccircle class='n' cx='70' cy='520' r='4.5'/%3E%3Ccircle class='n' cx='700' cy='516' r='4.5'/%3E%3Ccircle class='n' cx='1400' cy='512' r='4.5'/%3E%3C/svg%3E")}
+.inelec-hb .inelec-foto{animation:inelec-zoom 7s cubic-bezier(.2,.7,.2,1) backwards}
+.inelec-hb .inelec-foto.inelec-nueva{animation:inelec-zoom 7s cubic-bezier(.2,.7,.2,1) backwards,inelec-revela 1.4s linear backwards}
+.inelec-hb .inelec-escaner.inelec-corre{animation:inelec-escaner 1.4s linear}
+.inelec-hb .inelec-titulo{animation:inelec-escribe 1.1s cubic-bezier(.6,0,.2,1) .3s backwards}
+.inelec-hb .inelec-btn{animation:inelec-sube .7s cubic-bezier(.2,.7,.2,1) 1s backwards}
+.inelec-hb .inelec-btn-o{animation-delay:1.15s}
+}
+@keyframes inelec-zoom{from{transform:scale(1.14)}}
+@keyframes inelec-sube{from{opacity:0;transform:translateY(28px)}}
+@keyframes inelec-escribe{from{clip-path:inset(-20px 100% -20px -20px)}to{clip-path:inset(-20px -20px -20px -20px)}}
+@keyframes inelec-escaner{from{left:-18%;opacity:1}to{left:82%;opacity:1}}
+@keyframes inelec-revela{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+</style>
+<section class="inelec-hb" aria-label="Banner principal">
+<div class="inelec-fotos"></div>
+<div class="inelec-circuito" aria-hidden="true"></div>
+<div class="inelec-escaner" aria-hidden="true"></div>
+<div class="inelec-in">
+<h1 class="inelec-titulo">Calidad y continuidad de la energía</h1>
+<div class="inelec-cta">
+<a class="inelec-btn" href="#contacto">SOLICITAR COTIZACIÓN <span aria-hidden="true">→</span></a>
+<a class="inelec-btn inelec-btn-o" href="#soluciones">VER SOLUCIONES</a>
+</div>
+</div>
+<button class="inelec-pausa" type="button" aria-label="Pausar fotos">II</button>
+</section>
+<script>
+(function(){
+  /* ========= TUS FOTOS =========
+     En WordPress, cambia cada ruta por la URL de la foto en Medios.
+     "posicion" = qué parte se ve: horizontal y vertical. */
+  var FOTOS=[
+    {url:"assets/images/backgrounds/banner.jpeg",           posicion:"60% 28%", alt:"Técnicos de INELEC dando mantenimiento a equipos eléctricos"},
+    {url:"assets/images/backgrounds/equipo-inelec-gris.jpg",posicion:"62% 20%", alt:"Equipo de trabajo de INELEC"},
+    {url:"assets/images/backgrounds/hero-camara.png",       posicion:"70% 40%", alt:"Técnico instalando una cámara de seguridad"}
+  ];
+  var SEGUNDOS=6; /* tiempo que dura cada foto */
+  /* ============================= */
+  var calma=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function mezcla(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+  function inicia(s){
+    if(s.getAttribute("data-listo"))return;s.setAttribute("data-listo","1");
+    var caja=s.querySelector(".inelec-fotos"),luz=s.querySelector(".inelec-escaner"),boton=s.querySelector(".inelec-pausa");
+    var cola=[],actual=null,reloj=null,pausa=calma,buenas=FOTOS.slice();
+    function siguiente(){
+      if(!cola.length){cola=mezcla(buenas);if(cola.length>1&&cola[0]===actual)cola.push(cola.shift())}
+      return cola.shift();
+    }
+    function programa(){clearTimeout(reloj);if(!pausa&&buenas.length>1)reloj=setTimeout(cambia,SEGUNDOS*1000)}
+    function cambia(){
+      if(document.hidden&&actual){programa();return}
+      var f=siguiente();if(!f)return;
+      var img=new Image();
+      img.onload=function(){
+        var primera=!actual;actual=f;
+        img.className="inelec-foto"+(primera?"":" inelec-nueva");img.alt=f.alt;img.style.objectPosition=f.posicion;
+        caja.appendChild(img);
+        luz.classList.remove("inelec-corre");void luz.offsetWidth;luz.classList.add("inelec-corre");
+        setTimeout(function(){while(caja.children.length>1)caja.removeChild(caja.firstChild)},1600);
+        programa();
+      };
+      /* si una foto no existe, se salta y sigue con las demás */
+      img.onerror=function(){if(window.console)console.warn("Banner INELEC: no se encontró la foto",f.url);buenas=buenas.filter(function(x){return x!==f});cambia()};
+      img.src=f.url;
+    }
+    function pinta(){boton.textContent=pausa?"\u25B6":"II";boton.setAttribute("aria-label",pausa?"Reanudar fotos":"Pausar fotos")}
+    boton.addEventListener("click",function(){pausa=!pausa;pinta();if(pausa)clearTimeout(reloj);else cambia()});
+    pinta();cambia();
+  }
+  function todo(){Array.prototype.forEach.call(document.querySelectorAll(".inelec-hb"),inicia)}
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",todo);else todo();
+})();
+</script>
+<!-- ===== Fin del banner ===== -->
 
 <section class="sol" id="soluciones"><div class="heading"><span class="kicker">SOLUCIONES INTEGRALES</span><h2>Infraestructura y servicios <em>para cada necesidad</em></h2>
 <p>Las diferentes áreas en las que prestamos servicios y que en su conjunto conforman lo que denominamos SOLUCIONES INTEGRALES son:</p></div>
@@ -33,7 +127,7 @@
 <div class="sc-body"><span class="sc-icw"><img class="sc-ic" src="assets/images/iconos/servicios.png" alt=""></span><div><h3>Servicios técnicos</h3><p>Servicios de mantenimiento para garantizar la continuidad operativa y prolongar la vida útil de los equipos.</p></div><span class="sc-go" aria-hidden="true">→</span><span class="sc-more" aria-hidden="true">Ver más</span></div></a><a class="sc" href="./descontaminacion.html"><div class="sc-ph"><div class="sc-img" style="background-image:url('assets/images/servicios/descontaminacion.jpg')"></div></div>
 <div class="sc-body"><span class="sc-icw"><img class="sc-ic" src="assets/images/iconos/descontaminacion.png" alt=""></span><div><h3>Descontaminación a cámara plena y plenum</h3><p>Servicios de limpieza para mantener ambientes óptimos y garantizar el funcionamiento confiable de los equipos informáticos.</p></div><span class="sc-go" aria-hidden="true">→</span><span class="sc-more" aria-hidden="true">Ver más</span></div></a></div></section>
 
-<section class="ab" id="nosotros"><svg class="ab-lines" viewBox="0 0 1200 330" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><path d="M620 330 C 790 300, 900 185, 1010 175 S 1160 30, 1200 0" style="opacity:0.48"/><path d="M630 330 C 800 299, 900 186, 1010 176 S 1160 34, 1200 4" style="opacity:0.51"/><path d="M640 330 C 810 299, 901 187, 1011 177 S 1160 37, 1200 7" style="opacity:0.53"/><path d="M650 330 C 820 298, 901 189, 1011 179 S 1160 41, 1200 11" style="opacity:0.56"/><path d="M660 330 C 830 298, 902 190, 1012 180 S 1160 45, 1200 15" style="opacity:0.58"/><path d="M670 330 C 840 297, 902 191, 1012 181 S 1160 48, 1200 18" style="opacity:0.61"/><path d="M680 330 C 850 296, 903 192, 1013 182 S 1160 52, 1200 22" style="opacity:0.63"/><path d="M690 330 C 860 296, 903 193, 1013 183 S 1160 55, 1200 25" style="opacity:0.66"/><path d="M700 330 C 870 295, 904 195, 1014 185 S 1160 59, 1200 29" style="opacity:0.68"/><path d="M710 330 C 880 295, 904 196, 1014 186 S 1160 63, 1200 33" style="opacity:0.71"/><path d="M720 330 C 890 294, 905 197, 1015 187 S 1160 66, 1200 36" style="opacity:0.73"/><path d="M730 330 C 900 293, 905 198, 1015 188 S 1160 70, 1200 40" style="opacity:0.76"/><path d="M740 330 C 910 293, 905 200, 1015 190 S 1160 74, 1200 44" style="opacity:0.79"/><path d="M750 330 C 920 292, 906 201, 1016 191 S 1160 77, 1200 47" style="opacity:0.81"/><path d="M760 330 C 930 292, 906 202, 1016 192 S 1160 81, 1200 51" style="opacity:0.84"/><path d="M770 330 C 940 291, 907 203, 1017 193 S 1160 85, 1200 55" style="opacity:0.86"/><path d="M780 330 C 950 290, 907 204, 1017 194 S 1160 88, 1200 58" style="opacity:0.89"/><path d="M790 330 C 960 290, 908 206, 1018 196 S 1160 92, 1200 62" style="opacity:0.89"/><path d="M800 330 C 970 289, 908 207, 1018 197 S 1160 95, 1200 65" style="opacity:0.86"/><path d="M810 330 C 980 288, 909 208, 1019 198 S 1160 99, 1200 69" style="opacity:0.84"/><path d="M820 330 C 990 288, 909 209, 1019 199 S 1160 103, 1200 73" style="opacity:0.81"/><path d="M830 330 C 1000 287, 910 210, 1020 200 S 1160 106, 1200 76" style="opacity:0.79"/><path d="M840 330 C 1010 287, 910 212, 1020 202 S 1160 110, 1200 80" style="opacity:0.76"/><path d="M850 330 C 1020 286, 910 213, 1020 203 S 1160 114, 1200 84" style="opacity:0.73"/><path d="M860 330 C 1030 285, 911 214, 1021 204 S 1160 117, 1200 87" style="opacity:0.71"/><path d="M870 330 C 1040 285, 911 215, 1021 205 S 1160 121, 1200 91" style="opacity:0.68"/><path d="M880 330 C 1050 284, 912 217, 1022 207 S 1160 125, 1200 95" style="opacity:0.66"/><path d="M890 330 C 1060 284, 912 218, 1022 208 S 1160 128, 1200 98" style="opacity:0.63"/><path d="M900 330 C 1070 283, 913 219, 1023 209 S 1160 132, 1200 102" style="opacity:0.61"/><path d="M910 330 C 1080 282, 913 220, 1023 210 S 1160 135, 1200 105" style="opacity:0.58"/><path d="M920 330 C 1090 282, 914 221, 1024 211 S 1160 139, 1200 109" style="opacity:0.56"/><path d="M930 330 C 1100 281, 914 223, 1024 213 S 1160 143, 1200 113" style="opacity:0.53"/><path d="M940 330 C 1110 281, 915 224, 1025 214 S 1160 146, 1200 116" style="opacity:0.51"/><path d="M950 330 C 1120 280, 915 225, 1025 215 S 1160 150, 1200 120" style="opacity:0.48"/></svg>
+<section class="ab" id="nosotros"><svg class="ab-lines" viewBox="0 0 1200 330" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><path d="M620 330 C 790 300, 900 185, 1010 175 S 1160 30, 1200 0" style="opacity:0.48"/><path d="M630 330 C 800 299, 900 186, 1010 176 S 1160 34, 1200 4" style="opacity:0.51"/><path d="M640 330 C 810 299, 901 187, 1011 177 S 1160 37, 1200 7" style="opacity:0.53"/><path d="M650 330 C 820 298, 901 189, 1011 179 S 1160 41, 1200 11" style="opacity:0.56"/><path d="M660 330 C 830 298, 902 190, 1012 180 S 1160 45, 1200 15" style="opacity:0.58"/><path d="M670 330 C 840 297, 902 191, 1012 181 S 1160 48, 1200 18" style="opacity:0.61"/><path d="M680 330 C 850 296, 903 192, 1013 182 S 1160 52, 1200 22" style="opacity:0.63"/><path d="M690 330 C 860 296, 903 193, 1013 183 S 1160 55, 1200 25" style="opacity:0.66"/><path d="M700 330 C 870 295, 904 195, 1014 185 S 1160 59, 1200 29" style="opacity:0.68"/><path d="M710 330 C 880 295, 904 196, 1014 186 S 1160 63, 1200 33" style="opacity:0.71"/><path d="M720 330 C 890 294, 905 197, 1015 187 S 1160 66, 1200 36" style="opacity:0.73"/><path d="M730 330 C 900 293, 905 198, 1015 188 S 1160 70, 1200 40" style="opacity:0.76"/><path d="M740 330 C 910 293, 905 200, 1015 190 S 1160 74, 1200 44" style="opacity:0.79"/><path d="M750 330 C 920 292, 906 201, 1016 191 S 1160 77, 1200 47" style="opacity:0.81"/><path d="M760 330 C 930 292, 906 202, 1016 192 S 1160 81, 1200 51" style="opacity:0.84"/><path d="M770 330 C 940 291, 907 203, 1017 193 S 1160 85, 1200 55" style="opacity:0.86"/><path d="M780 330 C 950 290, 907 204, 1017 194 S 1160 88, 1200 58" style="opacity:0.89"/><path d="M790 330 C 960 290, 908 206, 1018 196 S 1160 92, 1200 62" style="opacity:0.89"/><path d="M800 330 C 970 289, 908 207, 1018 197 S 1160 95, 1200 65" style="opacity:0.86"/><path d="M810 330 C 980 288, 909 208, 1019 198 S 1160 99, 1200 69" style="opacity:0.84"/><path d="M820 330 C 990 288, 909 209, 1019 199 S 1160 103, 1200 73" style="opacity:0.81"/><path d="M830 330 C 1000 287, 910 210, 1020 200 S 1160 106, 1200 76" style="opacity:0.79"/><path d="M840 330 C 1010 287, 910 212, 1020 202 S 1160 110, 1200 80" style="opacity:0.76"/><path d="M850 330 C 1020 286, 910 213, 1020 203 S 1160 114, 1200 84" style="opacity:0.73"/><path d="M860 330 C 1030 285, 911 214, 1021 204 S 1160 117, 1200 87" style="opacity:0.71"/><path d="M870 330 C 1040 285, 911 215, 1021 205 S 1160 121, 1200 91" style="opacity:0.68"/><path d="M880 330 C 1050 284, 912 217, 1022 207 S 1160 125, 1200 95" style="opacity:0.66"/><path d="M890 330 C 1060 284, 912 218, 1022 208 S 1160 128, 1200 98" style="opacity:0.63"/><path d="M900 330 C 1070 283, 913 219, 1023 209 S 1160 132, 1200 102" style="opacity:0.61"/><path d="M910 330 C 1080 282, 913 220, 1023 210 S 1160 135, 1200 105" style="opacity:0.58"/><path d="M920 330 C 1090 282, 914 221, 1024 211 S 1160 139, 1200 109" style="opacity:0.56"/><path d="M930 330 C 1100 281, 914 223, 1024 213 S 1160 143, 1200 113" style="opacity:0.53"/><path d="M940 330 C 1110 281, 915 224, 1025 214 S 1160 146, 1200 116" style="opacity:0.51"/><path d="M950 330 C 1120 280, 915 225, 1025 215 S 1160 150, 1200 120" style="opacity:0.48"/><path class="pulso" d="M640 330 C 810 299, 901 187, 1011 177 S 1160 37, 1200 7" style="animation-duration:4.2s;animation-delay:-0s"/><path class="pulso" d="M700 330 C 870 295, 904 195, 1014 185 S 1160 59, 1200 29" style="animation-duration:5.4s;animation-delay:-2.1s"/><path class="pulso" d="M760 330 C 930 292, 906 202, 1016 192 S 1160 81, 1200 51" style="animation-duration:3.8s;animation-delay:-1.2s"/><path class="pulso" d="M820 330 C 990 288, 909 209, 1019 199 S 1160 103, 1200 73" style="animation-duration:5s;animation-delay:-3.4s"/><path class="pulso" d="M880 330 C 1050 284, 912 217, 1022 207 S 1160 125, 1200 95" style="animation-duration:4.4s;animation-delay:-0.6s"/><path class="pulso" d="M940 330 C 1110 281, 915 224, 1025 214 S 1160 146, 1200 116" style="animation-duration:5.8s;animation-delay:-4s"/></svg>
 <div class="ab-in"><span class="kicker">¿QUIÉNES SOMOS?</span><h2>Más de 20 años de experiencia</h2>
 <p>En INELEC somos una empresa con más de 20 años de experiencia en el diseño, integración y soporte de soluciones para la operación de empresas, instituciones e industrias.</p>
 <a class="btn ab-btn" href="quienes.html">Conocer más <b>→</b></a></div><span class="ab-wm">INELEC</span></section>
@@ -97,7 +191,7 @@
     </a>
   </div>
 </section>
-<section class="experience"><div class="heading"><span class="kicker">NUESTRA EXPERIENCIA</span><h2>Ingeniería con <em>experiencia</em></h2></div><div class="stats"><div><strong>+20</strong><span>años de experiencia</span></div><div><strong>Especialistas</strong><span>en cada área</span></div><div><strong>Soluciones</strong><span>a la medida</span></div><div><strong>Compromiso</strong><span>con nuestros clientes</span></div></div></section>
+<section class="experience"><div class="heading"><span class="kicker">NUESTRA EXPERIENCIA</span><h2>Ingeniería con <em>experiencia</em></h2></div><div class="stats"><div><strong data-contador="20">+20</strong><span>años de experiencia</span></div><div><strong>Especialistas</strong><span>en cada área</span></div><div><strong>Soluciones</strong><span>a la medida</span></div><div><strong>Compromiso</strong><span>con nuestros clientes</span></div></div></section>
 
 <section class="ct" id="contacto"><div class="ct-info"><span class="kicker">CONTACTO</span>
 <h2>Estamos preparados para <em>atender tus requerimientos</em></h2>
@@ -111,9 +205,28 @@
 <button class="btn" type="submit">SOLICITAR INFORMACIÓN <b>→</b></button></form></section>
 
 <section class="so" aria-label="Redes sociales"><h2>Síguenos en <em>nuestras redes</em></h2>
-<a href="https://www.facebook.com/search/top?q=INELEC%20Soluciones" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#15171A"/><path d="M13.2 19v-6h2l.3-2.4h-2.3V9.2c0-.7.2-1.2 1.2-1.2h1.2V5.9a16 16 0 0 0-1.8-.1c-1.8 0-3 1.1-3 3.1v1.7H8.8V13h2v6z" fill="#fff"/></svg><span><b>Facebook</b>Ver perfil de INELEC</span></a><a href="https://www.instagram.com/inelec_soluciones/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#15171A" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".8" fill="#15171A"/></svg><span><b>Instagram</b>@inelec_soluciones</span></a><a href="https://www.linkedin.com/search/results/companies/?keywords=INELEC%20Soluciones" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3" fill="#15171A"/><path d="M6.5 10h2.6v8H6.5zM7.8 5.8a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM10.7 10h2.5v1.1c.4-.7 1.3-1.3 2.6-1.3 2.4 0 2.8 1.6 2.8 3.6V18h-2.6v-4c0-1-.1-2.1-1.4-2.1s-1.4 1-1.4 2V18h-2.6z" fill="#fff"/></svg><span><b>LinkedIn</b>INELEC Soluciones</span></a></section>
+<a href="https://www.facebook.com/profile.php?id=61591833239174  " target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#15171A"/><path d="M13.2 19v-6h2l.3-2.4h-2.3V9.2c0-.7.2-1.2 1.2-1.2h1.2V5.9a16 16 0 0 0-1.8-.1c-1.8 0-3 1.1-3 3.1v1.7H8.8V13h2v6z" fill="#fff"/></svg><span><b>Facebook</b>Ver perfil de INELEC</span></a><a href="https://www.instagram.com/inelec_soluciones/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#15171A" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".8" fill="#15171A"/></svg><span><b>Instagram</b>@inelec_soluciones</span></a><a href="https://www.linkedin.com/search/results/companies/?keywords=INELEC%20Soluciones" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3" fill="#15171A"/><path d="M6.5 10h2.6v8H6.5zM7.8 5.8a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM10.7 10h2.5v1.1c.4-.7 1.3-1.3 2.6-1.3 2.4 0 2.8 1.6 2.8 3.6V18h-2.6v-4c0-1-.1-2.1-1.4-2.1s-1.4 1-1.4 2V18h-2.6z" fill="#fff"/></svg><span><b>LinkedIn</b>INELEC Soluciones</span></a></section>
 <footer class="ft"><small>© 2026 INELEC Soluciones. Todos los derechos reservados.</small><a href="index.html"><img src="assets/images/logo/logo-inelec.png" alt="INELEC Soluciones" width="150" height="50"></a></footer>
 
+<script>
+/* Contador de "Nuestra experiencia": sube de 0 a +20 al aparecer en pantalla */
+(function(){
+  var n=document.querySelector("[data-contador]");
+  if(!n||!("IntersectionObserver" in window)||window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  var fin=+n.getAttribute("data-contador"),dura=1600;
+  var ojo=new IntersectionObserver(function(v){
+    if(!v[0].isIntersecting)return;
+    ojo.disconnect();var t0=null;
+    requestAnimationFrame(function paso(t){
+      if(t0===null)t0=t;
+      var p=Math.min((t-t0)/dura,1);
+      n.textContent="+"+Math.round(fin*(1-Math.pow(1-p,3)));
+      if(p<1)requestAnimationFrame(paso);
+    });
+  },{threshold:.6});
+  ojo.observe(n);
+})();
+</script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>
